@@ -1,0 +1,6 @@
+{
+  "name": "Meow's 17th Birthday Adventure — Tanjema Akhter Ayesha",
+  "description": "An enchanted interactive 17th birthday adventure crafted with love by Tanjim for Tanjema Akhter Ayesha (Meow).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
